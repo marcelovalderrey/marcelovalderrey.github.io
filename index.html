@@ -77,7 +77,28 @@ h1{
     list-style:none;
     padding:0;
 }
+.columnas{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+    margin-top:20px;
+}
 
+.columna{
+    flex:1;
+    min-width:220px;
+    background:white;
+    border-radius:10px;
+    padding:20px;
+    box-shadow:0 0 10px rgba(0,0,0,0.08);
+}
+
+.columna h3{
+    color:#003366;
+    margin-top:0;
+}
+    
 .frase{
     color:#003366;
     font-size:1.2em;
@@ -115,7 +136,12 @@ h1{
 <div class="container">
 
     <img src="catalisis.jpg" class="banner" alt="Catálisis Creativa">
-
+    <p style="font-style:italic; color:#666;">
+    Catálisis Creativa<br>
+    Transformando experiencia y conocimiento
+    en nuevas posibilidades de desarrollo.
+</p>
+    
     <div class="contenido">
 
        <h1>Ing. Marcelo Valderrey</h1>
@@ -147,20 +173,43 @@ h1{
 
         <div class="destacados">
 
-            <h2>Áreas de colaboración</h2>
+    <h2>¿Qué puedo aportar?</h2>
 
-            <ul>
+    <div class="columnas">
 
-                <li>Desarrollo de productos</li>
-                <li>Capacitación técnica</li>
-                <li>Mejora continua</li>
-                <li>Innovación industrial</li>
-                <li>Desarrollo de capacidades internas</li>
-                <li>Transferencia de conocimiento</li>
+        <div class="columna">
+            <h3>DESARROLLO</h3>
 
-            </ul>
-
+            <p>
+            Desarrollo de productos<br>
+            Soluciones técnicas<br>
+            Innovación industrial
+            </p>
         </div>
+
+        <div class="columna">
+            <h3>CAPACITACIÓN</h3>
+
+            <p>
+            Formación técnica<br>
+            Mentoría profesional<br>
+            Transferencia de conocimiento
+            </p>
+        </div>
+
+        <div class="columna">
+            <h3>MEJORA INDUSTRIAL</h3>
+
+            <p>
+            Mejora continua<br>
+            Calidad y procesos<br>
+            Desarrollo de capacidades
+            </p>
+        </div>
+
+    </div>
+
+</div>
 
         <div class="frase">
 
@@ -170,6 +219,18 @@ h1{
 
         </div>
 
+        <h2>¿Por qué conversar?</h2>
+
+        <p>
+        Las organizaciones en crecimiento suelen enfrentarse a desafíos relacionados con la capacitación de personal,
+        la incorporación de tecnología, la mejora de procesos y el desarrollo de capacidades internas.
+        </p>
+
+        <p>
+        Una conversación inicial permite identificar rápidamente posibles oportunidades de mejora
+        y formas de colaboración adecuadas a cada situación.
+        </p>
+        
         <a class="boton"
            href="TU_URL_DE_LINKEDIN"
            target="_blank">
