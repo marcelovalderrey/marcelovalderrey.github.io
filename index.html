@@ -39,7 +39,11 @@ body{
     width:200px;
     max-width:70%;
     display:block;
-    margin:20px auto;
+    margin:0 auto 20px auto;
+
+    box-shadow:0 8px 25px rgba(0,0,0,0.15);
+
+    border-radius:50%;
 }
 
 .contenido{
@@ -64,6 +68,7 @@ h1{
     margin:auto;
     line-height:1.8;
     font-size:1.05em;
+    margin-bottom:40px;
 }
 
 .destacados{
@@ -108,14 +113,15 @@ h1{
 }
 
 .boton{
-    display:inline-block;
+  | display:inline-block;
     margin:10px;
-    padding:14px 24px;
+    padding:16px 28px;
     background:#0055aa;
     color:white;
     text-decoration:none;
-    border-radius:8px;
+    border-radius:30px;
     font-weight:bold;
+    transition:0.3s;
 }
 
 .boton:hover{
@@ -127,7 +133,12 @@ h1{
     color:#777;
     font-size:0.9em;
 }
-
+    
+h2{
+    color:#003366;
+    margin-top:50px;
+}
+    
 </style>
 
 </head>
@@ -246,9 +257,13 @@ h1{
             target="_blank">
             WhatsApp
         </a>
-
+        
+    <div class="frase">
+   "No se trata sólo de resolver problemas,
+    sino de desarrollar capacidades para afrontar los próximos."
     </div>
 
+    </div>
     <div class="footer">
         Marcelo Eduardo Valderrey · Ingeniero Mecánico · Consultor Técnico
     </div>
