@@ -146,11 +146,23 @@ h2{
     line-height:1.8;
 }
 
-    .botonera{
-    text-align:center;
+  .botonera{
+    display:flex;
+    justify-content:center;
+    gap:30px;
     margin-top:30px;
     margin-bottom:30px;
-}    
+}
+
+.icono img{
+    width:48px;
+    height:48px;
+    transition:0.2s;
+}
+
+.icono img:hover{
+    transform:scale(1.15);
+}
 
 </style>
 
@@ -254,27 +266,36 @@ h2{
 
     </div>
         
-    <div class="botonera">
+   <div class="botonera">
 
-    <a class="boton"
-       href="TU_URL_DE_LINKEDIN"
-       target="_blank">
-       LinkedIn
-    </a>
+  <a class="icono"
+     href="TU_URL_DE_LINKEDIN"
+     target="_blank"
+     title="Perfil LinkedIn">
 
-    <a class="boton"
-       href="perfil-profesional.pdf"
-       target="_blank">
-       Perfil PDF
-    </a>
+     <img src="linkedin.svg" alt="LinkedIn">
 
-    <a class="boton"
-       href="https://wa.me/5493415074352"
-       target="_blank">
-       WhatsApp
-    </a>
+  </a>
 
-    </div>
+  <a class="icono"
+     href="perfil-profesional.pdf"
+     target="_blank"
+     title="Perfil Profesional PDF">
+
+     <img src="pdf.svg" alt="PDF">
+
+  </a>
+
+  <a class="icono"
+     href="https://wa.me/5493415074352"
+     target="_blank"
+     title="WhatsApp">
+
+     <img src="whatsapp.svg" alt="WhatsApp">
+
+  </a>
+
+</div>
         
     <div class="frase">
    "No se trata sólo de resolver problemas,
